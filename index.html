@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reunification | The (3) Rs — TMMMC</title>
+  <style>
+    :root {
+      --navy: #0b1f4b;
+      --gold: #e6be1a;
+      --crimson: #7f1d1d;
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 19px;
+      line-height: 1.6;
+    }
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 4px solid var(--gold);
+      padding: 18px 24px;
+    }
+    .nav {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--gold);
+      letter-spacing: 0.5px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: bold;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--gold);
+      border: 2px solid var(--gold);
+    }
+    .hero {
+      background: linear-gradient(135deg, #0b1f4b 0%, #7f1d1d 100%);
+      color: #ffffff;
+      padding: 64px 24px;
+      text-align: center;
+    }
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 15px;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin: 0 0 18px;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 21px;
+      margin: 0 auto 28px;
+      max-width: 720px;
+      color: #f1f5f9;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      color: var(--navy);
+      margin: 0 0 12px;
+    }
+    .section-sub {
+      text-align: center;
+      color: var(--muted);
+      max-width: 700px;
+      margin: 0 auto 36px;
+      font-size: 19px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: #ffffff;
+      border: 2px solid #e2e8f0;
+      border-top: 5px solid var(--crimson);
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    }
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      color: var(--navy);
+    }
+    .card p {
+      margin: 0;
+      font-size: 18px;
+      color: #334155;
+    }
+    .highlight-band {
+      background: var(--navy);
+      color: #ffffff;
+      border-top: 4px solid var(--gold);
+      border-bottom: 4px solid var(--gold);
+      padding: 48px 24px;
+      margin-top: 24px;
+    }
+    .highlight-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .highlight-inner h2 {
+      color: var(--gold);
+      font-size: 30px;
+      margin: 0 0 14px;
+    }
+    .form-box {
+      background: #ffffff;
+      color: var(--text);
+      max-width: 680px;
+      margin: 0 auto;
+      border: 2px solid var(--gold);
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 14px 0 6px;
+      font-size: 18px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 18px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+    }
+    footer {
+      background: #071433;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 17px;
+      margin-top: 48px;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="brand">Reunification</div>
+      <div class="nav-links">
+        <a href="#pillars" class="btn btn-outline">The (3) Rs</a>
+        <a href="#inquire" class="btn">Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="badge">The (3) Rs &bull; TMMMC Initiative</span>
+      <h1>Restoration. Rejuvenation. Reunification.</h1>
+      <p>
+        Rebuilding purpose, strengthening families, and uniting our global legacy across food sovereignty, finance, housing, and advanced education.
+      </p>
+      <a href="#inquire" class="btn">Connect With Reunification</a>
+    </div>
+  </section>
+
+  <main class="container" id="pillars">
+    <h2 class="section-title">The (3) Rs Framework</h2>
+    <p class="section-sub">
+      A lasting foundation designed to restore what matters most, renew strength, and bring people back together in unity.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>1. Restoration</h3>
+        <p>
+          Reclaiming self-sufficiency through secure food pipelines, financial literacy, clean water, and generational asset ownership.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>2. Rejuvenation</h3>
+        <p>
+          Renewing mind, health, purpose, and creative energy through lifelong learning, wellness habits, and meaningful stewardship.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>3. Reunification</h3>
+        <p>
+          Bridging families, heritage, and international partners into one cohesive ecosystem built on trust, proof of service, and shared progress.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <section class="highlight-band">
+    <div class="highlight-inner">
+      <h2>One Vision, Working Together</h2>
+      <p style="font-size:20px; margin:0;">
+        Reunification ties together every pillar of THE MASTERS MIND MINISTRIES &amp; CONGLOMERATES (TMMMC)—from Eden Gardens 2 and Le Cartel Noire Bank to My Lithonia Project, UP Academy, and the Deep Space Telescopes Program.
+      </p>
+    </div>
+  </section>
+
+  <section class="container" id="inquire">
+    <h2 class="section-title">Get Involved</h2>
+    <p class="section-sub">
+      Reach out to learn more about The (3) Rs initiatives, upcoming gatherings, or partnership opportunities.
+    </p>
+    <div class="form-box">
+      <form action="mailto:support@the-mastersmind.com" method="post" enctype="text/plain">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="topic">I am interested in:</label>
+        <select id="topic" name="topic">
+          <option value="Restoration">Restoration Initiatives</option>
+          <option value="Rejuvenation">Rejuvenation &amp; Wellness</option>
+          <option value="Reunification">Reunification &amp; Heritage</option>
+          <option value="Partnership">Strategic Partnership</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us how you would like to connect..."></textarea>
+
+        <div style="margin-top:20px; text-align:center;">
+          <button type="submit" class="btn">Send Inquiry</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p style="margin:0 0 8px;">&copy; 2026 Reunification &bull; THE MASTERS MIND MINISTRIES &amp; CONGLOMERATES (TMMMC)</p>
+    <p style="margin:0;">
+      <a href="https://the-mastersmind.com">TMMMC Main Hub</a> &bull;
+      <a href="mailto:support@the-mastersmind.com">support@the-mastersmind.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
